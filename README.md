@@ -1,6 +1,6 @@
 # XSol Desktop — Releases
 
-Releases oficiais do **XSol Desktop**, app Windows para acesso à plataforma XSol IPTV.
+Releases oficiais do **XSol Desktop**, app Windows para acesso à plataforma XSol Player.
 
 ## Download
 
